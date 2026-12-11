@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: find-mafia
+    runtime: node
+    plan: free
+    buildCommand: echo "no build needed"
+    startCommand: node server.js

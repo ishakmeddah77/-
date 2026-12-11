@@ -1,0 +1,8 @@
+{
+  "name": "find-mafia",
+  "version": "0.1.0",
+  "description": "Find Mafia - لعبة مافيا أونلاين ثلاثية الأبعاد (نسخة تجريبية)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=16" }
+}
